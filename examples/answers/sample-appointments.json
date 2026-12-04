@@ -1,0 +1,23 @@
+{
+  "shopName": "Example Appointments",
+  "languages": [
+    "en"
+  ],
+  "defaultLanguage": "en",
+  "currency": "EUR",
+  "look": "noir",
+  "accentColour": "",
+  "businessType": "LocalBusiness",
+  "depositPercent": 0,
+  "freeCancellationHours": 24,
+  "leadDays": 1,
+  "scale": "small",
+  "hosting": "own-hardware",
+  "siteAddress": "http://localhost:3000",
+  "database": "memory",
+  "calendar": "shop",
+  "contactEmail": "hello@example.com",
+  "phone": "",
+  "address": "",
+  "timeZone": "Europe/London"
+}
