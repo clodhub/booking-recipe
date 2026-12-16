@@ -1,0 +1,178 @@
+{
+  "_placeholder": "Example content: replace the values with the shop's own, then delete this field.",
+  "format": 1,
+  "name": "Example Appointments",
+  "legalName": "Example Appointments",
+  "tagline": {
+    "en": "Sample appointments for evaluation.",
+    "es": "Sample appointments for evaluation.",
+    "fr": "Sample appointments for evaluation.",
+    "de": "Sample appointments for evaluation."
+  },
+  "description": {
+    "en": "Choose an example service and an available time. All services, prices, images and contact details are sample content.",
+    "es": "Choose an example service and an available time. All services, prices, images and contact details are sample content.",
+    "fr": "Choose an example service and an available time. All services, prices, images and contact details are sample content.",
+    "de": "Choose an example service and an available time. All services, prices, images and contact details are sample content."
+  },
+  "email": "hello@example.com",
+  "phone": "+1 202 555 0123",
+  "whatsapp": "",
+  "address": {
+    "street": "1 Example Street",
+    "city": "Example Town",
+    "postalCode": "00000",
+    "region": "",
+    "country": "ES"
+  },
+  "geo": {
+    "lat": 40.4168,
+    "lng": -3.7038
+  },
+  "timeZone": "Europe/Madrid",
+  "priceRange": "€€",
+  "images": {
+    "logo": "/images/example/logo.png",
+    "hero": "/images/example/hero.png",
+    "heroAlt": {
+      "en": "An example picture",
+      "es": "Una imagen de ejemplo",
+      "fr": "Une image d'exemple",
+      "de": "Ein Beispielbild"
+    }
+  },
+  "featured": [
+    "example-service-1",
+    "example-service-2",
+    "example-service-4",
+    "example-service-6"
+  ],
+  "testimonials": [],
+  "hours": {
+    "timeZone": "Europe/Madrid",
+    "defaultSchedule": "regular",
+    "schedules": [
+      {
+        "id": "regular",
+        "name": {
+          "en": "Regular hours",
+          "es": "Horario habitual",
+          "fr": "Horaires habituels",
+          "de": "Reguläre Öffnungszeiten"
+        },
+        "hours": {
+          "0": [],
+          "1": [
+            {
+              "open": "09:00",
+              "close": "13:00"
+            },
+            {
+              "open": "15:00",
+              "close": "19:00"
+            }
+          ],
+          "2": [
+            {
+              "open": "09:00",
+              "close": "13:00"
+            },
+            {
+              "open": "15:00",
+              "close": "19:00"
+            }
+          ],
+          "3": [
+            {
+              "open": "09:00",
+              "close": "13:00"
+            },
+            {
+              "open": "15:00",
+              "close": "19:00"
+            }
+          ],
+          "4": [
+            {
+              "open": "09:00",
+              "close": "13:00"
+            },
+            {
+              "open": "15:00",
+              "close": "19:00"
+            }
+          ],
+          "5": [
+            {
+              "open": "09:00",
+              "close": "13:00"
+            },
+            {
+              "open": "15:00",
+              "close": "19:00"
+            }
+          ],
+          "6": [
+            {
+              "open": "10:00",
+              "close": "14:00"
+            }
+          ]
+        }
+      },
+      {
+        "id": "quiet",
+        "name": {
+          "en": "Quiet season",
+          "es": "Temporada tranquila",
+          "fr": "Saison calme",
+          "de": "Ruhige Saison"
+        },
+        "hours": {
+          "0": [],
+          "1": [
+            {
+              "open": "11:00",
+              "close": "18:00"
+            }
+          ],
+          "2": [
+            {
+              "open": "11:00",
+              "close": "18:00"
+            }
+          ],
+          "3": [],
+          "4": [
+            {
+              "open": "11:00",
+              "close": "18:00"
+            }
+          ],
+          "5": [
+            {
+              "open": "11:00",
+              "close": "18:00"
+            }
+          ],
+          "6": [
+            {
+              "open": "10:00",
+              "close": "14:00"
+            }
+          ]
+        },
+        "byAppointmentDays": [
+          3
+        ]
+      }
+    ]
+  },
+  "homeVisits": {
+    "items": [
+      "example-service-1",
+      "example-service-3"
+    ]
+  },
+  "social": []
+}
