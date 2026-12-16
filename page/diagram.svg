@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+<rect width="1000" height="240" rx="20" fill="#141820"/>
+<g fill="#f3f5f7" font-family="sans-serif" text-anchor="middle">
+<text x="500" y="45" font-size="26">Appointment Booking</text>
+<text x="150" y="125" font-size="20">Service choices</text>
+<text x="390" y="125" font-size="20">Available times</text>
+<text x="650" y="125" font-size="20">Booking records</text>
+<text x="870" y="125" font-size="20">Calendar feed</text>
+<text x="500" y="205" font-size="16">Sample content - evaluation entry - unreviewed</text>
+</g><g stroke="#c3a97b" stroke-width="3"><path d="M240 118h55M480 118h70M745 118h45"/></g></svg>
